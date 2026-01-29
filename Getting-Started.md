@@ -4,6 +4,16 @@ Get oriented and build your first module.
 
 ---
 
+## Video Walkthrough
+
+> **"Your First Module" (5-7 min)** — A video walkthrough of the complete process from brief to delivery.
+>
+> *Video coming soon — will be embedded here when available.*
+>
+> The video covers: Setup, completing a brief, building slides, writing speaker notes, and QA check.
+
+---
+
 ## The Fast Path (5 minutes)
 
 1. **Decide your path:** Reworking existing content? Or building new?

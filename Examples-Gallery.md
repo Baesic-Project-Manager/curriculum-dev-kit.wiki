@@ -123,6 +123,24 @@ The sample ends with a timing verification table:
 
 ---
 
+---
+
+## Visual Examples
+
+> **Screenshot:** HTML slide template rendered in browser
+>
+> *Screenshot placeholder — will show the presentation template with slides rendered.*
+
+> **Screenshot:** Component library elements
+>
+> *Screenshot placeholder — will show callout boxes, stats grids, and two-column layouts in action.*
+
+> **Before/After:** Bullet notes vs conversational script
+>
+> *Comparison placeholder — will show side-by-side of bullet-point notes vs proper speaker notes.*
+
+---
+
 ## Common Patterns in the Examples
 
 ### 1. First-Person, Direct Address

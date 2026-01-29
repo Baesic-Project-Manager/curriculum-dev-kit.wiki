@@ -63,6 +63,8 @@ Total session:        90 min
 60 min ÷ 2.5 min/slide = 24 slides maximum
 ```
 
+**Tool:** Use the [Timing Calculator](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/tools/timing-calculator.html) to calculate your slide budget automatically.
+
 ### The Priority Budget Section
 
 | Topic | Priority | Slides |

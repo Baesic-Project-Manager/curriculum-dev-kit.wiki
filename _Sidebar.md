@@ -12,12 +12,20 @@
 - [[Speaker-Notes-Best-Practices]]
 - [[Examples-Gallery]]
 
+**Versioning**
+- [[Template-Changelog]]
+- [[Template-Migration]]
+
 ---
 
 **Repo Docs**
 - [Research Methodology](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/docs/research-methodology.md)
 - [Quality Standards](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/docs/quality-standards.md)
 - [Examples](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/tree/master/examples)
+
+**Tools**
+- [Timing Calculator](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/tools/timing-calculator.html)
+- [Brief Validator](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/scripts/validate_brief.py)
 
 **Ecosystem**
 - [How the Repos Connect](https://github.com/Matticus34/teaching-at-scale/wiki/Ecosystem-Overview)
