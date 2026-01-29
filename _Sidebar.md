@@ -13,9 +13,9 @@
 ---
 
 **Repo Docs**
-- [Research Methodology](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/main/docs/research-methodology.md)
-- [Quality Standards](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/main/docs/quality-standards.md)
-- [Examples](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/tree/main/examples)
+- [Research Methodology](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/docs/research-methodology.md)
+- [Quality Standards](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/docs/quality-standards.md)
+- [Examples](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/tree/master/examples)
 
 ---
 
