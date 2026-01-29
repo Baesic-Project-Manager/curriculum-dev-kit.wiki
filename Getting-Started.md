@@ -137,8 +137,21 @@ python scripts/validate_module.py "path/to/module"
 
 ---
 
+## Getting Help
+
+### Discussions vs Issues
+
+| Use... | For... |
+|--------|--------|
+| **[Discussions](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/discussions)** | Questions about templates, sharing your work, ideas |
+| **Issues** | Bug reports, template errors, specific feature requests |
+
+---
+
 ## Next Steps
 
 - [[Four-Phase-Workflow]] — Understand the complete methodology
 - [[Templates-Guide]] — Learn what each template does
+- [[Speaker-Notes-Best-Practices]] — Write effective delivery scripts
+- [[Examples-Gallery]] — See completed examples
 - [[FAQ]] — Avoid common mistakes

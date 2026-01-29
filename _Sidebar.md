@@ -9,6 +9,8 @@
 **Methodology**
 - [[Four-Phase-Workflow]]
 - [[Templates-Guide]]
+- [[Speaker-Notes-Best-Practices]]
+- [[Examples-Gallery]]
 
 ---
 
@@ -17,8 +19,7 @@
 - [Quality Standards](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/docs/quality-standards.md)
 - [Examples](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/tree/master/examples)
 
----
-
-**Related**
+**Ecosystem**
+- [How the Repos Connect](https://github.com/Matticus34/teaching-at-scale/wiki/Ecosystem-Overview)
 - [recording-pipeline](https://github.com/Baesic-Project-Manager/recording-pipeline)
-- [teaching-at-scale](https://github.com/Baesic-Project-Manager/teaching-at-scale)
+- [teaching-at-scale](https://github.com/Matticus34/teaching-at-scale)
