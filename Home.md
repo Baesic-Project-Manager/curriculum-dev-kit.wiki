@@ -96,5 +96,5 @@ curriculum-dev-kit/
 ## Getting Help
 
 - Check the [[FAQ]] for common mistakes
-- Review the [examples/](../examples/) directory for filled-out templates
-- Open an issue on GitHub for bugs or suggestions
+- Review the [examples](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/tree/main/examples) directory for filled-out templates
+- Open an [issue on GitHub](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/issues) for bugs or suggestions
