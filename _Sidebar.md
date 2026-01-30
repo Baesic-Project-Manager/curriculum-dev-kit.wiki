@@ -28,6 +28,6 @@
 - [Brief Validator](https://github.com/Baesic-Project-Manager/curriculum-dev-kit/blob/master/scripts/validate_brief.py)
 
 **Ecosystem**
-- [How the Repos Connect](https://github.com/Matticus34/teaching-at-scale/wiki/Ecosystem-Overview)
+- [How the Repos Connect](https://github.com/Baesic-Project-Manager/teaching-at-scale/wiki/Ecosystem-Overview)
 - [recording-pipeline](https://github.com/Baesic-Project-Manager/recording-pipeline)
-- [teaching-at-scale](https://github.com/Matticus34/teaching-at-scale)
+- [teaching-at-scale](https://github.com/Baesic-Project-Manager/teaching-at-scale)
